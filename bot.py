@@ -1,8 +1,8 @@
 import discord
 from discord.ext import commands
 from discord.ui import View, Button
-
-TOKEN = "MTUwMTg5OTU3MTIzNDczNDI3Mg.GuOxqx.Z3KJDn7XeWUfZn4Lq0dR1Ocqgm-TKeOLiB-Tb4"
+import os
+TOKEN = os.getenv("TOKEN")
 intents = discord.Intents.default()
 intents.members = True
 intents.message_content = True
